@@ -1,0 +1,1 @@
+The demo pricing page: the Starter plan costs 49 euros per month and includes one project. The Business plan costs 199 euros per month and includes ten projects and priority support. Contact the sales team for a custom enterprise plan.
